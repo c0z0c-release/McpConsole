@@ -1,0 +1,175 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- SPDX-FileCopyrightText: 2026 c0z0c <c0z0c@hotmail.com> -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>McpConsole 개인정보처리방침 / Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1b1b1f; --bg: #fff; --muted: #5f6368; --line: #d0d3d9; --accent: #0b57d0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e6e6ea; --bg: #121316; --muted: #a0a4ab; --line: #34373d; --accent: #8ab4f8; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.7 -apple-system, "Segoe UI", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p, li { margin: 6px 0; }
+  ul { padding-left: 1.2em; }
+  .meta { color: var(--muted); font-size: .92rem; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
+  a { color: var(--accent); }
+  code { font-size: .92em; }
+</style>
+</head>
+<body>
+<main>
+
+<section lang="ko">
+  <h1>McpConsole 개인정보처리방침</h1>
+  <p class="meta">시행일 2026-12-08 · 개발자 c0z0c.dev · 문의 <a href="https://github.com/c0z0c-release/McpConsole/issues">GitHub Issues</a> 또는 c0z0c@hotmail.com</p>
+  <p>McpConsole은 로컬 셸, SSH2, Telnet, 시리얼 포트, FTP/SFTP, HTTP, MCP 서버, 웹 브라우저 탭 같은 여러 연결을 한 창에서 쓰는 Windows 터미널 클라이언트입니다. UI, 명령줄, OLE COM, MCP(AI 어시스턴트)로 같은 세션을 제어할 수 있습니다. 아래는 이 앱이 정보를 다루는 방식입니다.</p>
+
+  <h2>1. 수집하는 정보</h2>
+  <ul>
+    <li>개발자 서버로 전송하거나 수집하는 개인정보가 없습니다. 개발자가 운영하는 서버도 없습니다.</li>
+    <li>광고, 사용 분석, 추적 도구를 사용하지 않습니다. 계정 가입도 없습니다.</li>
+  </ul>
+
+  <h2>2. 연결과 터미널 내용</h2>
+  <ul>
+    <li>앱은 사용자가 입력하거나 저장한 호스트(SSH, Telnet, FTP/SFTP, HTTP, MCP 서버)와 사용자가 연 웹 페이지로만 연결합니다. 그 서버와 주고받는 내용은 해당 서버의 운영자가 처리하며 개발자는 볼 수 없습니다.</li>
+    <li>웹 브라우저 탭은 Microsoft Edge WebView2 런타임으로 웹 페이지를 표시합니다. 방문한 사이트의 쿠키와 저장 데이터는 이 PC의 앱 데이터 폴더(<code>browser</code>)에 저장됩니다. 웹 엔진 자체의 정보 처리는 Microsoft의 개인정보 보호 정책을 따릅니다.</li>
+  </ul>
+
+  <h2>3. AI 도구(MCP)와의 연결</h2>
+  <ul>
+    <li>사용자가 "MCP 등록"으로 Claude, Codex, Antigravity 같은 AI 도구에 McpConsole을 등록하면, 그 AI 도구가 요청할 때 McpConsole이 세션을 열고 명령을 보내고 화면 내용을 돌려줍니다. 등록은 사용자가 직접 할 때만 이루어집니다.</li>
+    <li>이 앱은 그 내용을 개발자나 제3자에게 보내지 않습니다. 다만 AI 도구가 도구를 호출하면 그 결과(터미널 화면, 로그, 파일 목록 등)가 <b>사용자가 연결한 AI 도구(와 해당 AI 서비스)에게 전달</b>됩니다. 그 이후의 처리는 해당 서비스의 개인정보처리방침을 따르며, 이 앱이 통제할 수 없습니다.</li>
+    <li>AI 도구와는 이 PC 안에서만 통신합니다(이 앱이 AI 서비스로 직접 접속하지 않습니다).</li>
+  </ul>
+
+  <h2>4. 기기에 저장되는 정보</h2>
+  <p>포터블 판은 실행 파일 옆 폴더에, Microsoft Store 판은 <code>%LOCALAPPDATA%\McpConsole</code>에 저장합니다(환경 변수 <code>MCPCONSOLE_DATA_DIR</code>로 바꿀 수 있음).</p>
+  <ul>
+    <li><b>앱 설정과 창 상태</b> — 언어, 글꼴, 색상, 단축키, 창 위치와 탭 배치, 그리고 사용자가 "지난번 창 복원"을 켠 경우 닫을 때 열려 있던 창과 탭 목록 등(<code>config.ini</code>, <code>window.json</code>, <code>layout.json</code>, <code>lastsession.json</code>).</li>
+    <li><b>저장한 세션</b> — 세션 이름, 호스트, 포트, 사용자 이름, 신뢰한 SSH 호스트 키 등(<code>session.json</code>).</li>
+    <li><b>비밀번호</b> — 사용자가 "비밀번호 저장"을 고른 경우에만 저장합니다. 프로그램이 가진 키로 암호화해 세션 파일에 남기며, 이 암호화는 파일을 훑어보는 것을 막을 뿐 접근 권한을 대신하지 않습니다. 세션 파일을 다른 사람과 공유하지 마세요. 로그인 자동 입력 규칙에 사용자가 직접 적은 비밀번호는 평문으로 저장됩니다.</li>
+    <li><b>로그</b> — 사용자가 켠 경우의 세션 로그와 Hex 기록(터미널에 표시된 내용이 들어갈 수 있음), 진단 로그와 오류 기록(앱의 로그 폴더, 설정에서 끌 수 있음).</li>
+    <li><b>AI 도구 설정 파일</b> — 사용자가 등록을 선택하면 Claude Desktop, Claude Code, Codex, Antigravity의 설정 파일에 이 앱의 MCP 서버 항목(실행 경로와 인수)을 추가하거나 제거합니다. 다른 항목은 건드리지 않습니다.</li>
+    <li><b>COM 파일</b> — 사용자가 COM 어댑터를 설치하면 데이터 폴더의 <code>com</code> 폴더에 파일을 풀고 현재 사용자 레지스트리에 등록합니다.</li>
+  </ul>
+  <p>위 정보는 모두 기기 안에만 있으며 개발자에게 전송되지 않습니다.</p>
+
+  <h2>5. 네트워크 사용</h2>
+  <ul>
+    <li><b>사용자가 지정한 연결</b> — 2항에 적은 대로 사용자가 입력한 호스트로만 연결합니다.</li>
+    <li><b>업데이트 확인(GitHub에서 직접 받은 포터블 판만)</b> — 새 버전을 확인하고 내려받기 위해 GitHub(<code>c0z0c-release.github.io/McpConsole/files.json</code> 및 같은 Pages 사이트의 배포 파일)에 접속합니다. 7일에 한 번이며 설치는 항상 사용자 확인 후에 진행합니다. 요청에 사용자 식별 정보를 담지 않지만, 일반적인 웹 접속과 같이 GitHub가 접속 기록(IP 주소 등)을 처리할 수 있으며 이는 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a>을 따릅니다. 설정에서 끌 수 있습니다.</li>
+    <li><b>Microsoft Store 판</b>은 앱 자체 업데이트 확인 기능이 없습니다(Microsoft Store가 업데이트합니다).</li>
+  </ul>
+
+  <h2>6. 제3자 제공</h2>
+  <ul>
+    <li>수집한 정보를 제3자에게 제공하지 않습니다. 단, 3항에 적은 대로 사용자가 연결한 AI 도구에는 도구 결과가 전달됩니다.</li>
+  </ul>
+
+  <h2>7. 삭제</h2>
+  <ul>
+    <li>포터블 판은 실행 파일이 있는 폴더(설정, 세션, 로그가 함께 있음)를 지우면 됩니다.</li>
+    <li>Microsoft Store 판은 앱을 제거해도 <code>%LOCALAPPDATA%\McpConsole</code>이 남을 수 있습니다. 남아 있으면 직접 지울 수 있습니다.</li>
+    <li>AI 도구 설정 파일의 등록 항목은 앱의 <b>도구 &gt; MCP 등록</b> 창(또는 <code>ai-unregister</code> 명령)에서 제거할 수 있고, COM 등록은 <code>com-uninstall</code> 명령으로 지울 수 있습니다.</li>
+  </ul>
+
+  <h2>8. 아동</h2>
+  <ul>
+    <li>이 앱은 개발자와 기술 사용자를 위한 도구이며 아동을 대상으로 하지 않습니다.</li>
+  </ul>
+
+  <h2>9. 방침 변경</h2>
+  <ul>
+    <li>내용이 바뀌면 이 페이지에 시행일과 함께 게시합니다.</li>
+  </ul>
+
+  <h2>10. 문의</h2>
+  <ul>
+    <li><a href="https://github.com/c0z0c-release/McpConsole/issues">https://github.com/c0z0c-release/McpConsole/issues</a></li>
+    <li>c0z0c@hotmail.com</li>
+  </ul>
+</section>
+
+<hr>
+
+<section lang="en">
+  <h1>McpConsole Privacy Policy</h1>
+  <p class="meta">Effective 2026-12-08 · Developer c0z0c.dev · Contact <a href="https://github.com/c0z0c-release/McpConsole/issues">GitHub Issues</a> or c0z0c@hotmail.com</p>
+  <p>McpConsole is a Windows terminal client that puts many kinds of connections in one window: local shells, SSH2, Telnet, serial ports, FTP/SFTP, HTTP, MCP servers and a web browser tab. The same sessions can be controlled from the UI, the command line, OLE COM and MCP (AI assistants). This page explains how the app handles information.</p>
+
+  <h2>1. Information we collect</h2>
+  <ul>
+    <li>The app does not collect or send any personal information to the developer. The developer runs no servers for it.</li>
+    <li>The app uses no advertising, analytics or tracking tools. No account is required.</li>
+  </ul>
+
+  <h2>2. Connections and terminal content</h2>
+  <ul>
+    <li>The app connects only to hosts that you enter or save (SSH, Telnet, FTP/SFTP, HTTP, MCP servers) and to web pages that you open. What you exchange with those servers is handled by their operators; the developer cannot see it.</li>
+    <li>The web browser tab shows pages with the Microsoft Edge WebView2 runtime. Cookies and stored data of the sites you visit are kept on this PC in the app's data folder (<code>browser</code>). How the web engine itself handles information is governed by Microsoft's privacy policies.</li>
+  </ul>
+
+  <h2>3. Connecting AI tools (MCP)</h2>
+  <ul>
+    <li>If you register McpConsole with an AI tool (for example Claude, Codex or Antigravity) through "MCP Registration", that tool can ask McpConsole to open sessions, send commands and return screen contents. Registration happens only when you do it yourself.</li>
+    <li>The app does not send that content to the developer or to any third party. However, when an AI tool calls a tool, the result (terminal screens, logs, file listings and so on) is <b>passed to the AI tool you connected (and its AI service)</b>. How it is handled from there is governed by that service's privacy policy and is outside this app's control.</li>
+    <li>The app talks to AI tools only on this PC (the app itself does not connect to any AI service).</li>
+  </ul>
+
+  <h2>4. Information stored on your device</h2>
+  <p>The portable version stores data in the folder next to the executable; the Microsoft Store version uses <code>%LOCALAPPDATA%\McpConsole</code> (changeable with the <code>MCPCONSOLE_DATA_DIR</code> environment variable).</p>
+  <ul>
+    <li><b>App settings and window state</b> — language, fonts, colors, key bindings, window positions and tab layout, and, if you turn on restoring the last windows, the list of windows and tabs that were open when you closed the app (<code>config.ini</code>, <code>window.json</code>, <code>layout.json</code>, <code>lastsession.json</code>).</li>
+    <li><b>Saved sessions</b> — session names, hosts, ports, user names, trusted SSH host keys and similar (<code>session.json</code>).</li>
+    <li><b>Passwords</b> — stored only if you choose "save password". They are encrypted with a key built into the program; this keeps the file from being read casually but does not replace access control, so do not share session files. A password you type into a login auto-input rule is stored as plain text.</li>
+    <li><b>Logs</b> — session logs and Hex records if you turn them on (they can contain what was shown in the terminal), and diagnostic and error logs in the app's log folder (can be turned off in settings).</li>
+    <li><b>AI tool configuration files</b> — if you choose to register, the app adds or removes its own MCP server entry (executable path and arguments) in the configuration files of Claude Desktop, Claude Code, Codex and Antigravity. Other entries are left untouched.</li>
+    <li><b>COM files</b> — if you install the COM adapter, the app extracts files to the <code>com</code> folder in its data folder and registers them for the current user.</li>
+  </ul>
+  <p>All of this stays on your device and is never sent to the developer.</p>
+
+  <h2>5. Network use</h2>
+  <ul>
+    <li><b>Connections you specify</b> — as described in section 2, the app connects only to hosts you enter.</li>
+    <li><b>Update check (portable version downloaded from GitHub only)</b> — to check for and download new versions, the app connects to GitHub (<code>c0z0c-release.github.io/McpConsole/files.json</code> and distribution files on the same Pages site), at most once every 7 days, and always asks before installing. Requests contain no user-identifying information, but as with any web request GitHub may process connection records such as the IP address, under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. This can be turned off in settings.</li>
+    <li>The <b>Microsoft Store version</b> has no self-update check (Microsoft Store handles updates).</li>
+  </ul>
+
+  <h2>6. Sharing with third parties</h2>
+  <ul>
+    <li>We do not share any collected information with third parties. As described in section 3, tool results are passed to the AI tool you connect.</li>
+  </ul>
+
+  <h2>7. Deletion</h2>
+  <ul>
+    <li>For the portable version, delete the folder that contains the executable (settings, sessions and logs are stored there).</li>
+    <li>For the Microsoft Store version, <code>%LOCALAPPDATA%\McpConsole</code> may remain after uninstalling; you can delete it manually.</li>
+    <li>Registration entries in AI tool configuration files can be removed from <b>Tools &gt; MCP Registration</b> (or with the <code>ai-unregister</code> command), and the COM registration with the <code>com-uninstall</code> command.</li>
+  </ul>
+
+  <h2>8. Children</h2>
+  <ul>
+    <li>This app is a tool for developers and technical users and is not directed at children.</li>
+  </ul>
+
+  <h2>9. Changes</h2>
+  <ul>
+    <li>If this policy changes, the new version and its effective date will be posted on this page.</li>
+  </ul>
+
+  <h2>10. Contact</h2>
+  <ul>
+    <li><a href="https://github.com/c0z0c-release/McpConsole/issues">https://github.com/c0z0c-release/McpConsole/issues</a></li>
+    <li>c0z0c@hotmail.com</li>
+  </ul>
+</section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+    "generated":  "2026-12-10T07:42:24.5613061Z",
+    "files":  [
+                  {
+                      "kind":  "release",
+                      "version":  "1.0.0.0",
+                      "name":  "McpConsole.exe",
+                      "path":  "release/1.0.0.0/McpConsole.exe",
+                      "url":  "https://c0z0c-release.github.io/McpConsole/release/1.0.0.0/McpConsole.exe",
+                      "size":  9034240,
+                      "sha256":  "0b739b2c2319c9b4b7ce83e40bdc0da5c306ed8ad4fbebb744d7bc82785acdd2"
+                  },
+                  {
+                      "kind":  "release",
+                      "version":  "1.0.0.0",
+                      "name":  "McpConsole.msix",
+                      "path":  "release/1.0.0.0/McpConsole.msix",
+                      "url":  "https://c0z0c-release.github.io/McpConsole/release/1.0.0.0/McpConsole.msix",
+                      "size":  6574767,
+                      "sha256":  "aaf1ec408c0c339b09a8ee00d9f70616d60be4692692d9e61fcc7a9b7bdb34c0"
+                  }
+              ]
+}
